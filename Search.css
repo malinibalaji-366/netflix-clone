@@ -1,0 +1,20 @@
+.search {
+  position: fixed;
+  top: 15px;
+  right: 80px;
+  z-index: 200;
+}
+
+.search-input {
+  padding: 8px 15px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  width: 200px;
+  transition: width 0.3s ease;
+}
+
+/* Expand on focus */
+.search-input:focus {
+  width: 300px;
+}

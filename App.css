@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  background-color: #111;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
